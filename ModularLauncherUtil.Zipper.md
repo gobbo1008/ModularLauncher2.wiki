@@ -1,0 +1,7 @@
+Provides a wrapper for ICSharpCode.SharpZipLib
+
+### Methods
+    Unzip(Source File[, Target Path])
+Will unzip the Source File to the Target Path or, if not specified, to the folder the Source File is located in.
+Usage:
+    ModularLauncherUtil.Zipper.Unzip("C:\\somezipfile.zip", "C:\\users\\admin\\SomeFolder"); 
