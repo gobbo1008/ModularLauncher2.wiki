@@ -11,4 +11,4 @@ Will unzip the Source File to the Target Path or, if not specified, to the folde
 	public static void Zip(Source Folder, Target File)
 Zips the contents of the Source Folder into Target File.
 ### Usage
-	ModularLauncherUtil.Zipper.Tip("C:\\users\\admin\\SomeFolder", "C:\\somezipfile.zip");
+	ModularLauncherUtil.Zipper.Zip("C:\\users\\admin\\SomeFolder", "C:\\somezipfile.zip");
