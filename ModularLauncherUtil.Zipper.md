@@ -1,7 +1,7 @@
 Provides a wrapper for ICSharpCode.SharpZipLib  
 
-## Methods  
-### Unzip
+# Methods  
+## Unzip
 	public static void Unzip(Source File[, Target Path])
 Will unzip the Source File to the Target Path or, if not specified, to the folder the Source File is located in.  
 ### Usage  
